@@ -1,6 +1,6 @@
 # Agent Browser MCP
 
-[![Agent Browser MCP](https://github.com/oxylabs/oxylabs-agent-browser-mcp/blob/main/Github%20repositories%20banner%20v1%401x%20(1).png)](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser-mcp&groupid=877)
+[![Agent Browser MCP](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/160-agent-browser-mcp.png)](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser-mcp&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=agent-browser-mcp&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=agent-browser-mcp&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
